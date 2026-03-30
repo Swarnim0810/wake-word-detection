@@ -1,0 +1,7 @@
+X.npy
+y.npy
+speech_commands_v0.02/
+venv/
+__pycache__/
+*.pyc
+test.wav
